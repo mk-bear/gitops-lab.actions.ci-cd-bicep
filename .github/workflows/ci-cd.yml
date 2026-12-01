@@ -13,7 +13,7 @@ on:
 env:
   AZURE_RG: RG3
   AZURE_SUBSCRIPTION: 5ea38b4b-64f9-482f-9ddf-968ea678059a
-  AZURE-LOCATION: WestEurope
+  AZURE-LOCATION: SwedenCentral
 
 jobs:
   Build-Job:
